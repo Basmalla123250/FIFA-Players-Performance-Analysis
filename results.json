@@ -1,0 +1,100 @@
+{
+    "group_members": [
+        {
+            "name": "Hanen Mohamed",
+            "id": "2401246765"
+        },
+        {
+            "name": "Rahma Hany",
+            "id": "2401247261"
+        },
+        {
+            "name": "Fatma Hassan",
+            "id": "2401244308"
+        },
+        {
+            "name": "Basmalla Kareem",
+            "id": "2401245628"
+        },
+        {
+            "name": "Jana Sideek",
+            "id": "2401247191"
+        }
+    ],
+    "best_hyperparameters": {
+        "Logistic Regression": {
+            "C": 0.5,
+            "penalty": "l1",
+            "solver": "saga"
+        },
+        "SVM": {
+            "C": 1,
+            "gamma": "scale",
+            "kernel": "rbf"
+        },
+        "Decision Tree": {
+            "criterion": "entropy",
+            "max_depth": 10,
+            "min_samples_leaf": 4,
+            "min_samples_split": 20
+        },
+        "Random Forest": {
+            "max_depth": null,
+            "max_features": "sqrt",
+            "min_samples_leaf": 1,
+            "min_samples_split": 5,
+            "n_estimators": 100
+        },
+        "KNN": {
+            "metric": "manhattan",
+            "n_neighbors": 15,
+            "weights": "distance"
+        },
+        "Lasso Regression": {
+            "alpha": 0.007278953843983146
+        },
+        "Ridge Regression": {
+            "alpha": 923.6708571873866
+        }
+    },
+    "cv_stability": {
+        "regression": {
+            "model": "Soft Voting Regressor",
+            "metric": "RMSE",
+            "folds": 10,
+            "mean": 3.951054,
+            "std": 0.402439,
+            "fold_scores": [
+                3.588256,
+                3.939728,
+                4.531501,
+                4.379944,
+                3.634241,
+                3.940426,
+                3.257155,
+                4.014649,
+                3.706785,
+                4.517858
+            ]
+        },
+        "classification": {
+            "model": "Stacking Classifier",
+            "metric": "Weighted F1",
+            "folds": 10,
+            "mean": 0.860072,
+            "std": 0.006806,
+            "fold_scores": [
+                0.869451,
+                0.858625,
+                0.863276,
+                0.868239,
+                0.854471,
+                0.857605,
+                0.844674,
+                0.859909,
+                0.85975,
+                0.864719
+            ]
+        }
+    }
+}
